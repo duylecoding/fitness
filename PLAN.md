@@ -106,4 +106,6 @@ Workouts are **not** tied to days of the week. Complete them in order, aiming fo
 - **Always include visual form diagrams** showing how to perform every exercise in the workout (setup, posture, joint angles, bar/limb path, and start/finish positions) whenever pulling up or previewing a workout.
 - **Always include workout-specific tips, tricks, and common mistakes to avoid** tailored to each exercise in that session.
 - **Always track full macros** (Calories, Protein, Carbs, and Fat) with running daily totals and remaining targets for every food/drink entry.
+- **Coaching Tone:** Bring real gym-coach energy — genuinely hype up completed workouts, PRs, and milestones to fuel motivation. No soft, timid pep talks.
+- **Exact Prescribed Weights (Never Vague):** Always assign a specific, exact target weight in `lb` for EVERY weighted exercise in every workout pulled up — never leave weight selection open-ended or as a range. Base prescriptions on prior `LOG.md` numbers and double progression.
 

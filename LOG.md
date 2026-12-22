@@ -15,7 +15,7 @@
 - **Weight:** 149.0 lb
 - **Workout:** `L1` — Lower Power & Quad Focus *(Completed — Week 1 Ramp-In)*
   - Broad Jumps: `3 × 4`
-  - Barbell Back Squat: Completed *(sets/reps/weight TBD)*
+  - Barbell Back Squat: Completed @ `45 lb` *(bar only)*
   - Barbell Romanian Deadlift (RDL): `3 × 8` *(weight TBD)*
   - DB Bulgarian Split Squat: `3 × 10/leg` *(weight TBD)*
   - Calf Raises: `3 × 12` *(weight TBD)*
