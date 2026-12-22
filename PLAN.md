@@ -79,7 +79,9 @@ Workouts are **not** tied to days of the week. Complete them in order, aiming fo
 
 ### Daily Targets
 - **Calories:** **2,800 kcal/day** (surplus of ~350–400 kcal)
-- **Protein:** **140–155 g/day**
+- **Protein:** **140–155 g/day** (~21%)
+- **Carbs:** **360–380 g/day** (~53%)
+- **Fat:** **75–85 g/day** (~26%)
 - **Target Weight Gain:** **+0.5 lb/week** (~2 lb/month)
   - Weigh in 3–4 mornings/week (after bathroom, before food) and track the **weekly average**.
   - If weekly average isn't moving after 2 weeks → add **+150–200 kcal/day**.
@@ -96,3 +98,12 @@ Workouts are **not** tied to days of the week. Complete them in order, aiming fo
    - Choose calorie-dense proteins: chicken thighs, 85/15 ground beef, salmon, whole eggs, tofu + oil.
    - Add "invisible" calories: 1 tbsp olive oil, sesame oil, or butter on rice/veggies (+120 kcal, zero extra fullness).
    - Eat something within 1 hour of waking so you aren't playing catch-up at 9 PM.
+
+---
+
+## 4. Coaching & Display Preferences (Always Follow)
+
+- **Always include visual form diagrams** showing how to perform every exercise in the workout (setup, posture, joint angles, bar/limb path, and start/finish positions) whenever pulling up or previewing a workout.
+- **Always include workout-specific tips, tricks, and common mistakes to avoid** tailored to each exercise in that session.
+- **Always track full macros** (Calories, Protein, Carbs, and Fat) with running daily totals and remaining targets for every food/drink entry.
+
