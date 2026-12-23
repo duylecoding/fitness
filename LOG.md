@@ -32,10 +32,12 @@
     - *(12 oz 1" boneless ribeye: 820 kcal, 68g P, 0g C, 60g F | Pan-sautéed onions in steak drippings: 130 kcal, 0.5g P, 6g C, 12g F | Greek salad w/ olives, feta & olive oil: 280 kcal, 6g P, 12g C, 23.5g F | 1 russet mashed potato w/ ~2 tbsp butter & milk splash: 410 kcal, 6.5g P, 41g C, 24g F)*
   - 1× Magnum Mini Double Caramel Ice Cream Bar (Costco 18-ct): 160 kcal | 2g P | 16g C | 10g F
   - 15× Quest Tortilla Style Protein Chips (~0.58 bag): 80 kcal | 11g P | 3g C | 3g F
+  - 1× OLIPOP Vintage Cola (12 fl oz can): 50 kcal | 0g P | 17g C *(9g fiber)* | 0g F
+  - 8× gummies *(standard gummy candy estimate)*: 60 kcal | 1g P | 14g C | 0g F
 - **Daily Totals (Final):**
-  - **Calories:** 2,990 / 2,800 kcal *(+190 kcal)*
-  - **Protein:** 146.5 / 140–155g *(on target!)*
-  - **Carbs:** 246.5 / 360–380g *(~114–134g under)*
+  - **Calories:** 3,100 / 2,800 kcal *(+300 kcal)*
+  - **Protein:** 147.5 / 140–155g *(on target!)*
+  - **Carbs:** 277.5 / 360–380g *(~83–103g under)*
   - **Fat:** 160.0 / 75–85g *(+75g over)*
 
 ### 2026-12-21 (Day 1)
