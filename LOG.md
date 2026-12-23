@@ -28,11 +28,15 @@
   - 1× Einstein Bros. Plain Bagel w/ ½ Honey Almond Shmear & ½ Strawberry Shmear: 390 kcal | 10.5g P | 65.5g C | 10g F
     - *(Plain Bagel: 270 kcal, 9g P, 56g C, 1g F | ½ Honey Almond: 60 kcal, 1g P, 5g C, 4.5g F | ½ Strawberry: 60 kcal, 0.5g P, 4.5g C, 4.5g F)*
   - 1× Chocolate Milk Box (190 mL): 130 kcal | 3g P | 20g C | 4.5g F
-- **Daily Totals:**
-  - **Calories:** 1,110 / 2,800 kcal *(1,690 left)*
-  - **Protein:** 52.5 / 140–155g *(~88–103g left)*
-  - **Carbs:** 168.5 / 360–380g *(~192–212g left)*
-  - **Fat:** 27.5 / 75–85g *(~47.5–57.5g left)*
+  - **Leg-Day Steakhouse Dinner:** 1,640 kcal | 81g P | 59g C | 119.5g F
+    - *(12 oz 1" boneless ribeye: 820 kcal, 68g P, 0g C, 60g F | Pan-sautéed onions in steak drippings: 130 kcal, 0.5g P, 6g C, 12g F | Greek salad w/ olives, feta & olive oil: 280 kcal, 6g P, 12g C, 23.5g F | 1 russet mashed potato w/ ~2 tbsp butter & milk splash: 410 kcal, 6.5g P, 41g C, 24g F)*
+  - 1× Magnum Mini Double Caramel Ice Cream Bar (Costco 18-ct): 160 kcal | 2g P | 16g C | 10g F
+  - 15× Quest Tortilla Style Protein Chips (~0.58 bag): 80 kcal | 11g P | 3g C | 3g F
+- **Daily Totals (Final):**
+  - **Calories:** 2,990 / 2,800 kcal *(+190 kcal)*
+  - **Protein:** 146.5 / 140–155g *(on target!)*
+  - **Carbs:** 246.5 / 360–380g *(~114–134g under)*
+  - **Fat:** 160.0 / 75–85g *(+75g over)*
 
 ### 2026-12-21 (Day 1)
 - **Weight:** 150.0 lb
