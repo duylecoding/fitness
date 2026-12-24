@@ -2,7 +2,7 @@
 
 ## Current State
 - **Start Date:** 2026-12-21 (Day 1)
-- **Current Weight:** 149.0 lb (Target: 170.0 lb | Week 1 Avg: 149.5 lb)
+- **Current Weight:** 149.5 lb (Target: 170.0 lb | Week 1 Avg: 149.5 lb)
 - **Next Workout in Queue:** `U2` (Upper Hypertrophy — Week 1 Ramp-In)
 - **Last Workout Date:** 2026-12-22 (`L1`)
 - **Daily Targets:** 2,800 kcal | 140–155g P | ~360–380g C | ~75–85g F
@@ -10,6 +10,29 @@
 ---
 
 ## Check-In History
+
+### 2026-12-23 (Day 3)
+- **Weight:** 149.5 lb
+- **Workout:** Rest / Optional Light Active Recovery *(Next up: `U2` tomorrow)*
+- **Nutrition:**
+  - 1× Vietnamese Coffee *(~2.5 tbsp sweetened condensed milk baseline)*: 165 kcal | 4g P | 27g C | 4g F
+  - 1× medium banana: 105 kcal | 1g P | 27g C | 0.5g F
+  - 1× Einstein Bros. Plain Bagel w/ ½ Honey Almond Shmear & ½ Strawberry Shmear: 390 kcal | 10.5g P | 65.5g C | 10g F
+    - *(Plain Bagel: 270 kcal, 9g P, 56g C, 1g F | ½ Honey Almond: 60 kcal, 1g P, 5g C, 4.5g F | ½ Strawberry: 60 kcal, 0.5g P, 4.5g C, 4.5g F)*
+  - 1× Premier Protein Shake (11 fl oz): 160 kcal | 30g P | 4g C | 3g F
+  - 2× large eggs + 8× pork smoked cocktail sausage links *(2 servings)*: 480 kcal | 30g P | 5g C | 36g F
+    - *(8 sausage links: 340 kcal, 18g P, 4g C, 26g F | 2 large eggs: 140 kcal, 12g P, 1g C, 10g F)*
+  - **Sushi Omakase Dinner:** 1,105 kcal | 82.5g P | 115g C | 33.5g F
+    - *(Miso soup w/ tofu, seaweed & clams: 85 kcal, 8g P, 7g C, 2.5g F | 10 small omakase nigiris: 620 kcal, 50g P, 70g C, 15g F | Chawanmushi steamed egg w/ unagi: 180 kcal, 13.5g P, 6g C, 11g F | 1 hand roll: 220 kcal, 11g P, 32g C, 5g F)*
+  - 1× Magnum Mini Double Caramel Ice Cream Bar (Costco 18-ct): 160 kcal | 2g P | 16g C | 10g F
+  - 1× Ginger Ale (16 fl oz bottle): 180 kcal | 0g P | 49g C | 0g F
+  - 4× Chicken in a Biskit crackers *(1/3 serving)*: 55 kcal | 0.5g P | 6g C | 3g F
+  - Small serving of candy *(estimate)*: 60 kcal | 0g P | 15g C | 0g F
+- **Daily Totals (Final):**
+  - **Calories:** 2,860 / 2,800 kcal *(+60 kcal — dead on!)*
+  - **Protein:** 160.5 / 140–155g *(SMASHED! +5.5g over ceiling)*
+  - **Carbs:** 329.5g *(glycogen reloaded for `U2`)*
+  - **Fat:** 100.0g *(reconciles cleanly: 642 P + 1,318 C + 900 F = 2,860 kcal)*
 
 ### 2026-12-22 (Day 2)
 - **Weight:** 149.0 lb
