@@ -38,8 +38,8 @@ Workouts are **not** tied to days of the week. Complete them in order, aiming fo
 | 1 | Barbell Overhead Press (OHP) | 4 × 6–8 | 2–3 min | Standing, brace core & glutes |
 | 2 | Chin-Ups (underhand) | 4 × 6–10 | 2 min | Lats + heavy bicep stimulus |
 | 3 | Close-Grip Barbell Bench Press | 3 × 8–10 | 2 min | Hands shoulder-width; chest + triceps |
-| 4 | Chest-Supported Incline DB Row (20–25 lb) | 3 × 12–15 | 90s | 1s squeeze at top (or Pendlay Row 3×8–10) |
-| 5 | Incline DB Rear Delt Flyes (10–15 lb) | 3 × 15 | 60s | Posture & 3D shoulders |
+| 4 | Barbell Pendlay Row | 3 × 8–10 | 2 min | Strict horizontal torso, dead-stop off floor to lower chest |
+| 5 | Seated Bent-Over DB Rear Delt Flyes (10–15 lb) | 3 × 15 | 60s | Sit on end of bench, chest over knees; posture & 3D shoulders |
 | 6a | Incline DB Bicep Curls (15–25 lb) | 3 × 10–12 | 60s | Superset with #6b |
 | 6b | Overhead DB Triceps Extension (25 lb) | 3 × 10–12 | 60s | Single DB held with both hands |
 
