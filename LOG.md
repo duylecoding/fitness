@@ -2,14 +2,33 @@
 
 ## Current State
 - **Start Date:** 2026-12-21 (Day 1)
-- **Current Weight:** 149.5 lb (Target: 170.0 lb | Week 1 Avg: 149.5 lb)
-- **Next Workout in Queue:** `U2` (Upper Hypertrophy — Week 1 Ramp-In)
-- **Last Workout Date:** 2026-12-22 (`L1`)
+- **Current Weight:** 149.0 lb (Target: 170.0 lb | Week 1 Avg: 149.4 lb)
+- **Next Workout in Queue:** `L2` (Lower Athletic & Posterior Chain — Week 1 Ramp-In)
+- **Last Workout Date:** 2026-12-24 (`U2`)
 - **Daily Targets:** 2,800 kcal | 140–155g P | ~360–380g C | ~75–85g F
 
 ---
 
 ## Check-In History
+
+### 2026-12-24 (Day 4)
+- **Weight:** 149.0 lb
+- **Workout:** `U2` — Upper Hypertrophy *(Completed — Week 1 Ramp-In)*
+  - Barbell Overhead Press (OHP): Completed *(prescribed `4 × 6–8 @ 55 lb` — exact sets/weight TBD)*
+  - Chin-Ups (underhand): `4 × 6` @ `BW`
+  - Close-Grip Barbell Bench Press: `3 × 8` @ `65 lb`
+  - Chest-Supported Incline DB Row: `3 × 12` @ `25 lb/hand` *(beat prescribed 20 lb!)*
+  - Incline DB Rear Delt Flyes: `3 × 10` @ `15 lb/hand` *(beat prescribed 10 lb!)*
+  - Arms Superset (Incline DB Curls + OH DB Triceps Ext): `3 × 10` @ `25 lb`
+- **Nutrition:**
+  - 1× medium banana: 105 kcal | 1g P | 27g C | 0.5g F
+  - 18× Totino's Pizza Rolls *(3 servings, pepperoni baseline)*: 600 kcal | 15g P | 90g C | 24g F
+  - 1× Fairlife Nutrition Plan Chocolate Protein Shake (11.5 fl oz, 30g): 150 kcal | 30g P | 4g C | 2.5g F
+- **Daily Totals:**
+  - **Calories:** 855 / 2,800 kcal *(1,945 left)*
+  - **Protein:** 46.0 / 140–155g *(~94–109g left)*
+  - **Carbs:** 121.0 / 360–380g *(~239–259g left)*
+  - **Fat:** 27.0 / 75–85g *(~48–58g left)*
 
 ### 2026-12-23 (Day 3)
 - **Weight:** 149.5 lb
