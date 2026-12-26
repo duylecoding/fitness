@@ -2,14 +2,31 @@
 
 ## Current State
 - **Start Date:** 2026-12-21 (Day 1)
-- **Current Weight:** 149.1 lb (Target: 170.0 lb | Week 1 Avg: 149.3 lb)
-- **Next Workout in Queue:** `L2` (Lower Athletic & Posterior Chain — Week 1 Ramp-In)
-- **Last Workout Date:** 2026-12-24 (`U2`)
+- **Current Weight:** 148.9 lb (Target: 170.0 lb | Week 1 Avg: 149.3 lb)
+- **Next Workout in Queue:** `U1` (Upper Strength — Week 2 Progression)
+- **Last Workout Date:** 2026-12-26 (`L2`)
 - **Daily Targets:** 2,800 kcal | 140–155g P | ~360–380g C | ~75–85g F
 
 ---
 
 ## Check-In History
+
+### 2026-12-26 (Day 6)
+- **Weight:** 148.9 lb
+- **Workout:** `L2` — Lower Athletic & Posterior Chain *(Completed — Week 1 Sweep 4/4!)*
+  - Barbell Deadlift (Conventional): `3 × 5` @ `95 lb` *(prescribed)*
+  - Barbell Front / Pause Back Squat: `3 × 8–10` @ `55 lb` *(prescribed)*
+  - DB Reverse Lunges: `3 × 10/leg` @ `20 lb/hand` *(prescribed)*
+  - Single-Leg DB Calf Raises: `3 × 15/leg` @ `20 lb` *(prescribed)*
+  - Ab Circuit: `3 sets` @ `BW` *(prescribed)*
+- **Nutrition:**
+  - 1× Fairlife Nutrition Plan Chocolate Protein Shake (11.5 fl oz, 30g): 150 kcal | 30g P | 4g C | 2.5g F
+  - 250g Costco Rotisserie Chicken *(incl. 1 leg bone → ~222g edible meat/skin)*: 365 kcal | 50g P | 0g C | 18g F
+- **Daily Totals:**
+  - **Calories:** 515 / 2,800 kcal *(2,285 left)*
+  - **Protein:** 80.0 / 140–155g *(~60–75g left)*
+  - **Carbs:** 4.0 / 360–380g *(~356–376g left)*
+  - **Fat:** 20.5 / 75–85g *(~54.5–64.5g left)*
 
 ### 2026-12-25 (Day 5 — Christmas)
 - **Weight:** 149.1 lb
