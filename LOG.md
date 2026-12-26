@@ -2,7 +2,7 @@
 
 ## Current State
 - **Start Date:** 2026-12-21 (Day 1)
-- **Current Weight:** 149.0 lb (Target: 170.0 lb | Week 1 Avg: 149.4 lb)
+- **Current Weight:** 149.1 lb (Target: 170.0 lb | Week 1 Avg: 149.3 lb)
 - **Next Workout in Queue:** `L2` (Lower Athletic & Posterior Chain — Week 1 Ramp-In)
 - **Last Workout Date:** 2026-12-24 (`U2`)
 - **Daily Targets:** 2,800 kcal | 140–155g P | ~360–380g C | ~75–85g F
@@ -10,6 +10,28 @@
 ---
 
 ## Check-In History
+
+### 2026-12-25 (Day 5 — Christmas)
+- **Weight:** 149.1 lb
+- **Workout:** Rest *(Christmas Day — `L2` queued for tomorrow)*
+- **Nutrition:**
+  - 1× Premier Protein Shake *(mint/green carton, 11 fl oz, 30g)*: 160 kcal | 30g P | 4g C | 3g F
+  - 1× medium banana: 105 kcal | 1g P | 27g C | 0.5g F
+  - 3× large eggs + 9× pork smoked cocktail sausage links *(2.25 servings)*: 595 kcal | 38.5g P | 6g C | 44.5g F
+    - *(9 sausage links: 385 kcal, 20.5g P, 4.5g C, 29.5g F | 3 large eggs: 210 kcal, 18g P, 1.5g C, 15g F)*
+  - 2× Ferrero Rocher Chocolate Squares *(1 White + 1 Dark/Milk Hazelnut)*: 115 kcal | 1.5g P | 9.5g C | 7.5g F
+  - 1 serving Doritos Flamin' Hot Cool Ranch (28g): 150 kcal | 2g P | 18g C | 8g F
+  - **Unagi Don Dinner:** 960 kcal | 40.5g P | 86g C | 48.5g F
+    - *(½ tray Sliced Unagi Kabayaki, 200g / 2 servings: 640 kcal, 34g P, 16g C, 48g F | ~1.5 cups cooked white rice: 310 kcal, 6g P, 68g C, 0.5g F | ~½ cup sliced cucumbers: 10 kcal, 0.5g P, 2g C, 0g F)*
+  - 1× Senoble French Crème Brûlée (1 cup, 100g): 270 kcal | 4g P | 18g C | 19g F
+  - 1 bowl Post Honey Bunches of Oats Protein (Honey Roasted, ~1 cup) w/ ¾ cup whole milk: 365 kcal | 15g P | 51g C | 11g F
+    - *(Cereal 1 cup: 250 kcal, 9g P, 42g C, 5g F | ¾ cup whole milk: 115 kcal, 6g P, 9g C, 6g F)*
+  - 2× Slim Jim Original *(snack size 0.28 oz baseline)*: 80 kcal | 4g P | 2g C | 6g F
+- **Daily Totals (Final):**
+  - **Calories:** 2,800 / 2,800 kcal *(EXACT 2,800 bullseye!)*
+  - **Protein:** 136.5 / 140–155g *(~3.5g shy of 140g)*
+  - **Carbs:** 221.5g
+  - **Fat:** 148.0g
 
 ### 2026-12-24 (Day 4)
 - **Weight:** 149.0 lb
