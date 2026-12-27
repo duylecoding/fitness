@@ -22,11 +22,18 @@
 - **Nutrition:**
   - 1× Fairlife Nutrition Plan Chocolate Protein Shake (11.5 fl oz, 30g): 150 kcal | 30g P | 4g C | 2.5g F
   - 250g Costco Rotisserie Chicken *(incl. 1 leg bone → ~222g edible meat/skin)*: 365 kcal | 50g P | 0g C | 18g F
-- **Daily Totals:**
-  - **Calories:** 515 / 2,800 kcal *(2,285 left)*
-  - **Protein:** 80.0 / 140–155g *(~60–75g left)*
-  - **Carbs:** 4.0 / 360–380g *(~356–376g left)*
-  - **Fat:** 20.5 / 75–85g *(~54.5–64.5g left)*
+  - **Bartlett's Dinner *(conservative)*:** 1,630 kcal | 64g P | 143g C | 87g F
+    - *(½ Asian Noodle Salad: 320 kcal, 7g P, 38g C, 16g F | Famous French Dip Au Jus: 910 kcal, 52g P, 55g C, 51g F | Shoestring French Fries: 400 kcal, 5g P, 50g C, 20g F)*
+  - 1× Magnum Mini Double Caramel Ice Cream Bar (Costco 18-ct): 160 kcal | 2g P | 16g C | 10g F
+  - 1 bowl Post Honey Bunches of Oats Protein (Honey Roasted, ~1 cup) w/ ¾ cup whole milk: 365 kcal | 15g P | 51g C | 11g F
+    - *(Cereal 1 cup: 250 kcal, 9g P, 42g C, 5g F | ¾ cup whole milk: 115 kcal, 6g P, 9g C, 6g F)*
+  - 2× Slim Jim Original *(snack size 0.28 oz baseline)*: 80 kcal | 4g P | 2g C | 6g F
+  - Some gummies *(~6–8 pieces estimate)*: 60 kcal | 1g P | 14g C | 0g F
+- **Daily Totals (Final):**
+  - **Calories:** 2,810 / 2,800 kcal *(+10 kcal — bullseye!)*
+  - **Protein:** 166.0 / 140–155g *(NEW PROTEIN PR — 166g!)*
+  - **Carbs:** 230.0g
+  - **Fat:** 134.5g
 
 ### 2026-12-25 (Day 5 — Christmas)
 - **Weight:** 149.1 lb
