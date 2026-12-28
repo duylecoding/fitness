@@ -2,7 +2,7 @@
 
 ## Current State
 - **Start Date:** 2026-12-21 (Day 1)
-- **Current Weight:** 148.9 lb (Target: 170.0 lb | Week 1 Avg: 149.3 lb)
+- **Current Weight:** 150.1 lb (Target: 170.0 lb | Week 1 Final Avg: 149.4 lb)
 - **Next Workout in Queue:** `U1` (Upper Strength — Week 2 Progression)
 - **Last Workout Date:** 2026-12-26 (`L2`)
 - **Daily Targets:** 2,800 kcal | 140–155g P | ~360–380g C | ~75–85g F
@@ -10,6 +10,36 @@
 ---
 
 ## Check-In History
+
+### 2026-12-28 (Day 8 — Week 2)
+- **Weight:** *(TBD)*
+- **Workout:** `U1` — Upper Strength *(Week 2 Progression — queued)*
+- **Nutrition:**
+  - 1× Fairlife Nutrition Plan Chocolate Protein Shake (11.5 fl oz, 30g): 150 kcal | 30g P | 4g C | 2.5g F
+- **Daily Totals:**
+  - **Calories:** 150 / 2,800 kcal *(2,650 left)*
+  - **Protein:** 30.0 / 140–155g *(110–125g left)*
+  - **Carbs:** 4.0 / 360–380g *(~356–376g left)*
+  - **Fat:** 2.5 / 75–85g *(~72.5–82.5g left)*
+
+### 2026-12-27 (Day 7 — End of Week 1)
+- **Weight:** 150.1 lb *(new bulk high!)*
+- **Workout:** Rest / Optional Light Active Recovery *(Week 1 swept 4/4 — Week 2 `U1` starts tomorrow!)*
+- **Nutrition:**
+  - 1× Premier Protein Mint Chocolate Shake (11 fl oz, 30g): 160 kcal | 30g P | 4g C | 3g F
+  - **Buldak Carbonara + Eggs & Sausages:** 885 kcal | 33.5g P | 67.5g C | 52g F
+    - *(Samyang Buldak Carbonara Bowl 105g: 470 kcal, 7g P, 63g C, 21g F | 6.5 pork cocktail sausage links: 275 kcal, 14.5g P, 3.5g C, 21g F | 2 large eggs: 140 kcal, 12g P, 1g C, 10g F)*
+  - 1× Vita Sparkling Apple Green Tea Drink *(310 mL can @ 30 kcal/100 mL)*: 95 kcal | 0g P | 23.5g C | 0g F
+  - **Mian & Bao Dinner *(conservative)*:** 1,130 kcal | 54g P | 132g C | 42g F
+    - *(2× pork Xiao Long Bao: 130 kcal, 7g P, 13g C, 5.5g F | ~½ order Chengdu Cold Noodle: 220 kcal, 7g P, 36g C, 5.5g F | Stir-fried Bok Choy ~1 cup: 85 kcal, 2.5g P, 5g C, 6g F | Misc noodles shared portion: 340 kcal, 14g P, 48g C, 10g F | 1× Shumai: 70 kcal, 5g P, 6g C, 3g F | 1× Chili Oil Wonton: 75 kcal, 3.5g P, 6g C, 4g F | Beef Noodle Soup ~⅓ bowl shared: 210 kcal, 15g P, 18g C, 8g F)*
+  - 1× Jeni's Splendid Ice Creams Standard *(2 half-scoops: Maple Whiskey Pecan + Brambleberry Crisp, cup)*: 390 kcal | 5.5g P | 42g C | 22g F
+    - *(½ Maple Whiskey Pecan: 200 kcal, 3g P, 19.5g C, 12g F | ½ Brambleberry Crisp: 190 kcal, 2.5g P, 22.5g C, 10g F)*
+  - 1× Chobani 20g Protein Strawberries & Cream Yogurt Drink *(1 bottle, 296 mL)*: 170 kcal | 20g P | 14g C | 3g F
+- **Daily Totals (Final):**
+  - **Calories:** 2,830 / 2,800 kcal *(+30 kcal — bullseye!)*
+  - **Protein:** 143.0 / 140–155g *(on target!)*
+  - **Carbs:** 283.0g
+  - **Fat:** 122.0g
 
 ### 2026-12-26 (Day 6)
 - **Weight:** 148.9 lb
