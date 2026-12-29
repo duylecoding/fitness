@@ -3,8 +3,8 @@
 ## Current State
 - **Start Date:** 2026-12-21 (Day 1)
 - **Current Weight:** 150.1 lb (Target: 170.0 lb | Week 1 Final Avg: 149.4 lb)
-- **Next Workout in Queue:** `U1` (Upper Strength — Week 2 Progression)
-- **Last Workout Date:** 2026-12-26 (`L2`)
+- **Next Workout in Queue:** `L1` (Lower Power & Quad Focus — Week 2 Progression)
+- **Last Workout Date:** 2026-12-28 (`U1`)
 - **Daily Targets:** 2,800 kcal | 140–155g P | ~360–380g C | ~75–85g F
 
 ---
@@ -13,14 +13,29 @@
 
 ### 2026-12-28 (Day 8 — Week 2)
 - **Weight:** *(TBD)*
-- **Workout:** `U1` — Upper Strength *(Week 2 Progression — queued)*
+- **Workout:** `U1` — Upper Strength *(Completed — Week 2)*
+  - Barbell Flat Bench Press: `4 sets` @ `65 lb` *(pushed extra reps to compensate for plate gap — can't load 85 lb yet)*
+  - Pull-Ups (overhand): `4 × 7` @ `BW` *(PR — up from 4×6 in Week 1!)*
+  - Barbell Incline Bench Press (30°): `3 × 8` @ `65 lb`
+  - Barbell Bent-Over Row: `3 sets` @ `65 lb` *(pushed extra reps to compensate for plate gap)*
+  - DB Lateral Raises *(superset)*: `3 × 12` @ `10 lb / hand` *(up from 3×8 in Week 1!)*
+  - DB Hammer Curls *(superset)*: `3 × 10` @ `25 lb / hand` *(up from 3×8 in Week 1!)*
 - **Nutrition:**
   - 1× Fairlife Nutrition Plan Chocolate Protein Shake (11.5 fl oz, 30g): 150 kcal | 30g P | 4g C | 2.5g F
-- **Daily Totals:**
-  - **Calories:** 150 / 2,800 kcal *(2,650 left)*
-  - **Protein:** 30.0 / 140–155g *(110–125g left)*
-  - **Carbs:** 4.0 / 360–380g *(~356–376g left)*
-  - **Fat:** 2.5 / 75–85g *(~72.5–82.5g left)*
+  - 1× Pork Egg Roll *(78g)*: 180 kcal | 5g P | 19g C | 9g F
+  - 1 serving Prawn Hacao w/ Soy Ginger Sauce *(3 pieces, 85g)*: 130 kcal | 7g P | 17g C | 4g F
+  - 1× Chobani 20g Protein Yogurt Drink *(1 bottle, 296 mL)*: 170 kcal | 20g P | 14g C | 3g F
+  - **Chipotle Bowl** *(2× White Rice, 2× Chicken, Sour Cream, Cheese, Lettuce, Red Salsa, Pico)*: 1,060 kcal | 80g P | 92g C | 39g F
+    - *(2× White Rice: 420 kcal, 8g P, 80g C, 8g F | 2× Chicken: 360 kcal, 64g P, 0g C, 14g F | Sour Cream: 110 kcal, 2g P, 2g C, 9g F | Cheese: 110 kcal, 6g P, 1g C, 8g F | Lettuce + Red Salsa + Pico: 60 kcal, 0g P, 9g C, 0g F)*
+  - 1 serving H-E-B Swoon Ice Cream *(⅔ cup, 135g)*: 380 kcal | 5g P | 37g C | 25g F
+  - 0.8× Mountain Dew Baja Blast *(80% of 12 fl oz can)*: 135 kcal | 0g P | 35g C | 0g F
+  - 2 servings Post Honey Bunches of Oats Protein *(Honey Roasted, 2 cups)* w/ ~1 cup whole milk: 650 kcal | 26g P | 96g C | 18g F
+    - *(Cereal 2 cups: 500 kcal, 18g P, 84g C, 10g F | 1 cup whole milk: 150 kcal, 8g P, 12g C, 8g F)*
+- **Daily Totals (Final):**
+  - **Calories:** 2,855 / 2,800 kcal *(+55 kcal — bullseye!)*
+  - **Protein:** 173.0 / 140–155g *(NEW ALL-TIME PROTEIN PR — 173g!)*
+  - **Carbs:** 314.0g
+  - **Fat:** 100.5g
 
 ### 2026-12-27 (Day 7 — End of Week 1)
 - **Weight:** 150.1 lb *(new bulk high!)*

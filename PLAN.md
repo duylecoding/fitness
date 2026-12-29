@@ -107,5 +107,6 @@ Workouts are **not** tied to days of the week. Complete them in order, aiming fo
 - **Always include workout-specific tips, tricks, and common mistakes to avoid** tailored to each exercise in that session.
 - **Always track full macros** (Calories, Protein, Carbs, and Fat) with running daily totals and remaining targets for every food/drink entry.
 - **Coaching Tone:** Bring real gym-coach energy — genuinely hype up completed workouts, PRs, and milestones to fuel motivation. No soft, timid pep talks.
-- **Exact Prescribed Weights (Never Vague):** Always assign a specific, exact target weight in `lb` for EVERY weighted exercise in every workout pulled up — never leave weight selection open-ended or as a range. Base prescriptions on prior `LOG.md` numbers and double progression.
+- **Exact Prescribed Weights & Exact Rep Targets (Never Vague):** Always assign a specific, exact target weight in `lb` AND a specific, exact rep target (e.g., `4 × 8`, not `4 × 6–8`) for EVERY exercise in every workout pulled up — never leave weight or rep selection open-ended. Base prescriptions on prior `LOG.md` numbers and double progression.
+- **Current Barbell Plate Constraint (as of Dec 28, 2026):** Cannot currently load `85 lb` (can load `45`, `65`, `75`, `95` lb; planning to buy a pair of `5 lb` and `2.5 lb` plates). Until then, prescribe only loadable weights and bridge jumps with exact rep progression.
 
