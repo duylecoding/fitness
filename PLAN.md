@@ -79,9 +79,9 @@ Workouts are **not** tied to days of the week. Complete them in order, aiming fo
 
 ### Daily Targets
 - **Calories:** **2,800 kcal/day** (surplus of ~350–400 kcal)
-- **Protein:** **140–155 g/day** (~21%)
-- **Carbs:** **360–380 g/day** (~53%)
-- **Fat:** **75–85 g/day** (~26%)
+- **Protein:** **150 g/day** (600 kcal · ~21%)
+- **Carbs:** **370 g/day** (1,480 kcal · ~53%)
+- **Fat:** **80 g/day** (720 kcal · ~26%)
 - **Target Weight Gain:** **+0.5 lb/week** (~2 lb/month)
   - Weigh in 3–4 mornings/week (after bathroom, before food) and track the **weekly average**.
   - If weekly average isn't moving after 2 weeks → add **+150–200 kcal/day**.
@@ -105,7 +105,7 @@ Workouts are **not** tied to days of the week. Complete them in order, aiming fo
 
 - **Always include visual form diagrams** showing how to perform every exercise in the workout (setup, posture, joint angles, bar/limb path, and start/finish positions) whenever pulling up or previewing a workout.
 - **Always include workout-specific tips, tricks, and common mistakes to avoid** tailored to each exercise in that session.
-- **Always track full macros** (Calories, Protein, Carbs, and Fat) with running daily totals and remaining targets for every food/drink entry.
+- **Always track full macros with Single Exact Targets (No Ranges):** Track Calories, Protein, Carbs, and Fat against exact single targets (`2,800 kcal | 150g P | 370g C | 80g F`) — never display target ranges or remaining ranges.
 - **Coaching Tone:** Bring real gym-coach energy — genuinely hype up completed workouts, PRs, and milestones to fuel motivation. No soft, timid pep talks.
 - **Exact Prescribed Weights & Exact Rep Targets (Never Vague):** Always assign a specific, exact target weight in `lb` AND a specific, exact rep target (e.g., `4 × 8`, not `4 × 6–8`) for EVERY exercise in every workout pulled up — never leave weight or rep selection open-ended. Base prescriptions on prior `LOG.md` numbers and double progression.
 - **Current Barbell Plate Constraint (as of Dec 28, 2026):** Cannot currently load `85 lb` (can load `45`, `65`, `75`, `95` lb; planning to buy a pair of `5 lb` and `2.5 lb` plates). Until then, prescribe only loadable weights and bridge jumps with exact rep progression.

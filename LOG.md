@@ -2,14 +2,40 @@
 
 ## Current State
 - **Start Date:** 2026-12-21 (Day 1)
-- **Current Weight:** 150.1 lb (Target: 170.0 lb | Week 1 Final Avg: 149.4 lb)
-- **Next Workout in Queue:** `L1` (Lower Power & Quad Focus — Week 2 Progression)
-- **Last Workout Date:** 2026-12-28 (`U1`)
-- **Daily Targets:** 2,800 kcal | 140–155g P | ~360–380g C | ~75–85g F
+- **Current Weight:** 151.2 lb (Target: 170.0 lb | Week 1 Final Avg: 149.4 lb | Week 2 Avg: 151.2 lb)
+- **Next Workout in Queue:** `U2` (Upper Hypertrophy — Week 2 Progression)
+- **Last Workout Date:** 2026-12-29 (`L1`)
+- **Daily Targets:** 2,800 kcal | 150g P | 370g C | 80g F
 
 ---
 
 ## Check-In History
+
+### 2026-12-29 (Day 9 — Week 2)
+- **Weight:** 151.2 lb *(NEW BULK HIGH — +1.2 lb from Day 1 start!)*
+- **Workout:** `L1` — Lower Power & Quad Focus *(Completed — Week 2, 6 straight sessions!)*
+  - Broad Jumps: `3 × 4` @ `BW` *(prescribed)*
+  - Barbell Back Squat: `4 × 6` @ `65 lb` *(NEW PR — +20 lb over Week 1 bar-only!)*
+  - Barbell Romanian Deadlift (RDL): `3 × 8` @ `75 lb` *(prescribed)*
+  - DB Bulgarian Split Squat: `3 × 10/leg` @ `15 lb / hand` *(prescribed)*
+  - Single-Leg DB Calf Raise: `3 × 15/leg` @ `20 lb` *(+3 reps/set over Week 1!)*
+  - Hanging Knee / Leg Raises: `3 × 12` @ `BW` *(+2 reps/set over Week 1!)*
+- **Nutrition:**
+  - 1× medium banana: 105 kcal | 1g P | 27g C | 0.5g F
+  - 1× Vietnamese Coffee *(~2.5 tbsp sweetened condensed milk baseline)*: 165 kcal | 4g P | 27g C | 4g F
+  - 1× large egg: 70 kcal | 6g P | 0.5g C | 5g F
+  - 19× McDonald's Chicken McNuggets *(skipped a couple fries to keep conservative)*: 790 kcal | 43.5g P | 48.5g C | 46.5g F
+  - **Khao Mun Gai Dinner *(conservative)*:** 910 kcal | 58g P | 73g C | 40g F
+    - *(2× poached chicken thighs + some chicken skin: 430 kcal, 48g P, 0g C, 25g F | Heaping scoop ~1.5 cups ginger rice: 420 kcal, 6g P, 68g C, 12.5g F | Side chicken soup + ginger-soy sauce: 60 kcal, 4g P, 5g C, 2.5g F)*
+  - 1× OLIPOP *(12 fl oz can)*: 45 kcal | 0g P | 16g C *(9g fiber)* | 0g F
+  - 1× Chobani 20g Protein Yogurt Drink *(1 bottle, 296 mL)*: 170 kcal | 20g P | 14g C | 3g F
+  - 1× Magnum Mini Double Caramel Ice Cream Bar *(Costco 18-ct)*: 160 kcal | 2g P | 16g C | 10g F
+  - 2 servings Quest Tortilla Style Protein Chips *(64g)*: 280 kcal | 38g P | 8g C | 10g F
+- **Daily Totals (Final):**
+  - **Calories:** 2,695 / 2,800 kcal *(105 under)*
+  - **Protein:** 172.5 / 150g *(+22.5g over — back-to-back 170g+ protein days!)*
+  - **Carbs:** 230.0 / 370g
+  - **Fat:** 119.0 / 80g
 
 ### 2026-12-28 (Day 8 — Week 2)
 - **Weight:** *(TBD)*
