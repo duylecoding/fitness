@@ -30,12 +30,12 @@
   - 1× OLIPOP *(12 fl oz can)*: 45 kcal | 0g P | 16g C *(9g fiber)* | 0g F
   - 1× Chobani 20g Protein Yogurt Drink *(1 bottle, 296 mL)*: 170 kcal | 20g P | 14g C | 3g F
   - 1× Magnum Mini Double Caramel Ice Cream Bar *(Costco 18-ct)*: 160 kcal | 2g P | 16g C | 10g F
-  - 2 servings Quest Tortilla Style Protein Chips *(64g)*: 280 kcal | 38g P | 8g C | 10g F
+  - 2 servings Quest Protein Chips *(multi-serve bag, 56g / ~30 chips)*: 260 kcal | 22g P | 16g C *(6g fiber)* | 14g F
 - **Daily Totals (Final):**
-  - **Calories:** 2,695 / 2,800 kcal *(105 under)*
-  - **Protein:** 172.5 / 150g *(+22.5g over — back-to-back 170g+ protein days!)*
-  - **Carbs:** 230.0 / 370g
-  - **Fat:** 119.0 / 80g
+  - **Calories:** 2,675 / 2,800 kcal *(125 under)*
+  - **Protein:** 156.5 / 150g *(+6.5g over — target hit!)*
+  - **Carbs:** 238.0 / 370g
+  - **Fat:** 123.0 / 80g
 
 ### 2026-12-28 (Day 8 — Week 2)
 - **Weight:** *(TBD)*
