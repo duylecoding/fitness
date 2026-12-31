@@ -11,6 +11,24 @@
 
 ## Check-In History
 
+### 2026-12-30 (Day 10 — Week 2)
+- **Weight:** 151.2 lb *(back-to-back bulk high!)*
+- **Workout:** Rest / Optional Light Active Recovery *(after back-to-back `U1` + `L1` — `U2` queued next)*
+- **Nutrition:**
+  - 1× Premier Protein Shake (11 fl oz, 30g): 160 kcal | 30g P | 4g C | 3g F
+  - **Layne's 5-Piece Spicy Tender Combo + Sweet Tea *(official Layne's PDF, 75% fries & toast)*:** 1,280 kcal | 49g P | 112.5g C | 73.5g F
+    - *(5 Spicy Fingers: 480 kcal, 45g P, 20g C, 26g F | 75% Crinkle Fries: 220 kcal, 1.5g P, 25.5g C, 13g F | 75% Texas Toast: 135 kcal, 2.5g P, 15g C, 6.5g F | 1× Layne's Sauce 2 oz: 270 kcal, 0g P, 6g C, 28g F | Sweet Tea 22 oz w/ ice ~70% liquid: 175 kcal, 0g P, 46g C, 0g F)*
+  - 1× medium banana: 105 kcal | 1g P | 27g C | 0.5g F
+  - 1× Buddy's Burger Double Spicy w/ Cheese *(official Buddy's PDF)*: 990 kcal | 60g P | 31g C | 70g F
+  - 1 serving Doritos Flamin' Hot Cool Ranch *(1 oz / 28g)*: 150 kcal | 2g P | 18g C | 8g F
+  - 1× Sprecher Cranberry Ginger Ale *(16 fl oz bottle)*: 190 kcal | 0g P | 49g C | 0g F
+  - 1 serving Quest Protein Chips *(multi-serve bag, 28g / ~15 chips)*: 130 kcal | 11g P | 8g C *(3g fiber)* | 7g F
+- **Daily Totals (Final):**
+  - **Calories:** 3,005 / 2,800 kcal *(+205 over)*
+  - **Protein:** 153.0 / 150g *(+3.0g over — target hit!)*
+  - **Carbs:** 249.5 / 370g
+  - **Fat:** 162.0 / 80g *(+82.0g over)*
+
 ### 2026-12-29 (Day 9 — Week 2)
 - **Weight:** 151.2 lb *(NEW BULK HIGH — +1.2 lb from Day 1 start!)*
 - **Workout:** `L1` — Lower Power & Quad Focus *(Completed — Week 2, 6 straight sessions!)*
