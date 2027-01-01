@@ -2,14 +2,42 @@
 
 ## Current State
 - **Start Date:** 2026-12-21 (Day 1)
-- **Current Weight:** 151.2 lb (Target: 170.0 lb | Week 1 Final Avg: 149.4 lb | Week 2 Avg: 151.2 lb)
-- **Next Workout in Queue:** `U2` (Upper Hypertrophy — Week 2 Progression)
-- **Last Workout Date:** 2026-12-29 (`L1`)
+- **Current Weight:** 153.0 lb (Target: 170.0 lb | Week 1 Final Avg: 149.4 lb | Week 2 Avg: 151.8 lb)
+- **Next Workout in Queue:** `L2` (Lower Athletic & Posterior Chain — Week 2 Progression)
+- **Last Workout Date:** 2026-12-31 (`U2`)
 - **Daily Targets:** 2,800 kcal | 150g P | 370g C | 80g F
 
 ---
 
 ## Check-In History
+
+### 2026-12-31 (Day 11 — Week 2, NYE)
+- **Weight:** 153.0 lb *(new scale high — likely ~1–1.5 lb sodium/water bump from yesterday's Layne's + Buddy's 3,005 kcal day)*
+- **Workout:** `U2` — Upper Hypertrophy *(Completed — Week 2, 7 straight sessions!)*
+  - Barbell Overhead Press (OHP): `4 × 6` @ `45 lb` *(bar only — sharp pull in upper left pec attempting 65 lb; monitor before Week 3 `U1`)*
+  - Chin-Ups (underhand): `4 × 7` @ `BW` *(NEW PR — up from 4×6 in Week 1!)*
+  - Close-Grip Barbell Bench Press: `3 × 8` @ `65 lb` *(plate gap: can't load 75 lb yet)*
+  - Barbell Pendlay Row: `3 × 8` @ `65 lb` *(NEW swap — plate gap: can't load 75 lb yet)*
+  - Seated Bent-Over DB Rear Delt Flyes: `3 × 15` @ `15 lb / hand` *(NEW swap — +5 reps/set over Week 1!)*
+  - Incline DB Bicep Curls *(superset)*: `3 × 12` @ `25 lb / hand` *(+2 reps/set over Week 1!)*
+  - Overhead DB Triceps Extension *(superset)*: `3 × 12` @ `25 lb` *(+2 reps/set over Week 1!)*
+- **Nutrition:**
+  - 1× Oikos Pro Cultured Dairy Drink (7 fl oz, 23g): 120 kcal | 23g P | 5g C | 1.5g F
+  - 10× Totino's Pizza Rolls *(1.67 servings, pepperoni baseline)*: 335 kcal | 8.5g P | 50g C | 13.5g F
+  - 4× Potstickers *(conservative)*: 200 kcal | 10g P | 26g C | 6g F
+  - 1× Smucker's Uncrustables PB & Strawberry Jam *(2 oz)*: 210 kcal | 6g P | 28g C | 9g F
+  - 1 glass whole milk *(8 fl oz / 1 cup)*: 150 kcal | 8g P | 12g C | 8g F
+  - 1× Chobani 20g Protein Yogurt Drink *(1 bottle, 296 mL)*: 170 kcal | 20g P | 14g C | 3g F
+  - **Khao Mun Gai Dinner w/ Soup *(conservative, Day 9 baseline)*:** 910 kcal | 58g P | 73g C | 40g F
+    - *(2× poached chicken thighs + skin: 430 kcal, 48g P, 0g C, 25g F | ~1.5 cups ginger rice: 420 kcal, 6g P, 68g C, 12.5g F | Side chicken soup + dipping sauce: 60 kcal, 4g P, 5g C, 2.5g F)*
+  - 1 bag Quest Tortilla Style Protein Chips *(32g)*: 140 kcal | 19g P | 5g C *(1g fiber)* | 5g F
+  - 1× Magnum Mini Double Caramel Ice Cream Bar *(Costco 18-ct)*: 160 kcal | 2g P | 16g C | 10g F
+  - 1 serving H-E-B Swoon Ice Cream *(⅔ cup, 135g)*: 380 kcal | 5g P | 37g C | 25g F
+- **Daily Totals (Final):**
+  - **Calories:** 2,775 / 2,800 kcal *(-25 kcal — bullseye!)*
+  - **Protein:** 159.5 / 150g *(+9.5g over — 4 straight 150g+ days!)*
+  - **Carbs:** 266.0 / 370g
+  - **Fat:** 121.0 / 80g *(+41.0g over)*
 
 ### 2026-12-30 (Day 10 — Week 2)
 - **Weight:** 151.2 lb *(back-to-back bulk high!)*
