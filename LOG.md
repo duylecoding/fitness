@@ -2,7 +2,7 @@
 
 ## Current State
 - **Start Date:** 2026-12-21 (Day 1)
-- **Current Weight:** 153.0 lb (Target: 170.0 lb | Week 1 Final Avg: 149.4 lb | Week 2 Avg: 151.8 lb)
+- **Current Weight:** 152.3 lb (Target: 170.0 lb | Week 1 Final Avg: 149.4 lb | Week 2 Avg: 151.9 lb)
 - **Next Workout in Queue:** `L2` (Lower Athletic & Posterior Chain — Week 2 Progression)
 - **Last Workout Date:** 2026-12-31 (`U2`)
 - **Daily Targets:** 2,800 kcal | 150g P | 370g C | 80g F
@@ -10,6 +10,26 @@
 ---
 
 ## Check-In History
+
+### 2027-01-01 (Day 12 — Week 2, New Year's Day)
+- **Weight:** 152.3 lb *(settled cleanly off yesterday's 153.0 sodium bump — Week 2 Avg: 151.9 lb!)*
+- **Workout:** Rest Day *(gives upper left pec extra recovery — `L2` queued for tomorrow to sweep Week 2 4/4!)*
+- **Nutrition:**
+  - 1× Premier Protein Shake (11 fl oz, 30g): 160 kcal | 30g P | 4g C | 3g F
+  - **½ Whataburger A.1. Thick & Hearty Burger + ½ Large Fries:** 790 kcal | 30.5g P | 66.5g C | 46g F
+    - *(½ A.1. Thick & Hearty Burger: 525 kcal, 27.5g P, 32.5g C, 32g F | ½ Large Fries: 265 kcal, 3g P, 34g C, 14g F)*
+  - ~80% Whataburger Medium Root Beer *(32 oz w/ ice)*: 230 kcal | 0g P | 63g C | 0g F
+  - **½ Pinthouse Pizza Pepperoni & Basil *(4 slices of 16" pie, conservative)*:** 1,000 kcal | 44g P | 112g C | 42g F
+  - 1× Fountain Soda *(~12 fl oz liquid w/ ice)*: 150 kcal | 0g P | 40g C | 0g F
+  - 1× Chobani 20g Protein Yogurt Drink *(1 bottle, 296 mL)*: 170 kcal | 20g P | 14g C | 3g F
+  - **Instant Noodles + 2 Eggs:** 650 kcal | 23g P | 67g C | 32g F
+    - *(1 pack instant noodles, 113g label: 510 kcal, 11g P, 66g C, 22g F | 2 large eggs: 140 kcal, 12g P, 1g C, 10g F)*
+  - 1× medium banana: 105 kcal | 1g P | 27g C | 0.5g F
+- **Daily Totals (Final):**
+  - **Calories:** 3,255 / 2,800 kcal *(+455 over — glycogen loaded for `L2`!)*
+  - **Protein:** 148.5 / 150g *(-1.5g — dead-on!)*
+  - **Carbs:** 393.5 / 370g *(+23.5g over)*
+  - **Fat:** 126.5 / 80g *(+46.5g over)*
 
 ### 2026-12-31 (Day 11 — Week 2, NYE)
 - **Weight:** 153.0 lb *(new scale high — likely ~1–1.5 lb sodium/water bump from yesterday's Layne's + Buddy's 3,005 kcal day)*
